@@ -43,9 +43,9 @@ cost about $22.50: the assembler's price list was part of the design.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/grigoredy-gif/VanMoof-S1-ECU"><img src="img/ecu-s1.jpg" alt="3D view of the ECU S1 board"></a>
+<a href="https://github.com/grigoredy-gif/VanMoof-S1-ECU"><img src="img/ecu-s1.jpg" alt="The assembled ECU S1 board next to the ECU S2 board"></a>
 <br><b><a href="https://github.com/grigoredy-gif/VanMoof-S1-ECU">ECU S1: the same job for the older VanMoof S1</a></b>
-<br><sub>Work for Segreto E-Bikes NL · ordered, December 2026</sub>
+<br><sub>Work for Segreto E-Bikes NL · built, works on the bench</sub>
 <br><br>An older bike with almost nothing in common inside. 57 parts in a sealed box, measured with a ruler, photos and a
 3D-printed plate. One requirement shaped it: the lock must open from a USB power bank when the battery is dead.
 </td>
@@ -59,6 +59,9 @@ clean rule check, and an accredited one was for sale. The story is about knowing
 </tr>
 </table>
 
+**On the drawing board:** [our own motor controller](https://github.com/grigoredy-gif/VanMoof-S1-ECU/blob/main/docs/motor-controller.md)
+for both VanMoofs. The first layout and the first heat simulation are done; nothing has been built yet.
+
 The satellite station and the LED heart are open source. The VanMoof repositories tell the story; their design files
 stay private.
 
@@ -67,7 +70,7 @@ stay private.
 - **Hardware:** KiCad (also driven by Python scripts), LTspice, 4nec2/NEC2, analogue and RF design, PCB layout,
   design for assembly
 - **Digital and embedded:** Verilog, AMD Vivado, ESP32, STM8, Microchip PIC, C/C++
-- **Software:** MATLAB, Python, Git
+- **Software:** MATLAB, Python (also for heat simulations of circuit boards), Git
 - **Lab:** vector network analyser, ADALM-Pluto SDR, SatDump, oscilloscope, soldering, board bring-up
 
 ### Also
