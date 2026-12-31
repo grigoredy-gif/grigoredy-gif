@@ -4,6 +4,16 @@ Second-year Electrical Engineering student at the **University of Twente** (Neth
 electronics from an idea to a board that actually gets made: requirements, simulation, schematic, layout,
 review, ordering, and then finding out why it doesn't work yet.
 
+### My website
+
+<a href="https://grigoredy-gif.github.io/"><img src="img/website.jpg" alt="The home page of my website in an old-style window, next to a phone that shows the antenna calculator"></a>
+
+All my projects in one place, with pictures: **[grigoredy-gif.github.io](https://grigoredy-gif.github.io/)**
+
+Two things there work right in your browser: a [calculator for QFH antennas](https://grigoredy-gif.github.io/calculator.html),
+based on John Coppens' formulas, and the [LED heart](https://grigoredy-gif.github.io/led-heart.html) with the timing and
+the buttons of the real firmware.
+
 ### Projects
 
 <table>
@@ -78,4 +88,4 @@ stay private.
 Teaching assistant for Circuit Analysis 2 and its labs at the University of Twente, and electrical engineer
 (freelance) at Segreto E-Bikes NL.
 
-📫 [LinkedIn](https://www.linkedin.com/in/edy-grigore-73a3a5441/)
+📫 [LinkedIn](https://www.linkedin.com/in/edy-grigore-73a3a5441/) · 🌐 [My website](https://grigoredy-gif.github.io/)
